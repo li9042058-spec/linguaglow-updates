@@ -1,0 +1,10 @@
+{
+  "version": "1.0.2",
+  "published_at": "2026-12-04T13:35:09Z",
+  "notes": "v1.0.2 更新内容：\n- 修复开启 FlClash/VPN TUN 模式时移动端局域网地址识别为 198.18.x.x 及 HTTPS 证书 SAN 未随 IP 自动更新的问题（Win/Mac 双端）\n- 新增【我的】页面正版授权有效期、剩余天数展示与一键换码续期",
+  "release_url": "https://github.com/li9042058-spec/linguaglow-updates/releases/tag/v1.0.2",
+  "assets": {
+    "frontend": "https://github.com/li9042058-spec/linguaglow-updates/releases/download/v1.0.2/LinguaGlow_Patch_Frontend_v1.0.2.zip",
+    "win": "https://github.com/li9042058-spec/linguaglow-updates/releases/download/v1.0.2/LinguaGlow_Patch_Win_v1.0.2.zip"
+  }
+}
