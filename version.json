@@ -3,7 +3,7 @@
   "release_notes": "v1.0.3 全栈大版本升级（第一波 + 第二波 + 第三波 + 频道画廊与联机体检）：\n1. 拾光馆 & 国产剧嘴替全新「频道画廊」：内置 6 位 B站官方/高粉英语博主（带真实高清头像与纯净官方视频，支持分页加载更多）+ 6 位 YouTube 原版官方频道切换 + 5 部国产剧（支持多部/多季切换与站内搜剧增删），自动磁盘缓存秒开。\n2. 全站词库方案 A 自动联动：打开已有词库的视频自动同步左下角与全站词库；首次收藏生词/表达自动创建「博主/剧名 → 视频/集数」目录并全站切换。\n3. 视频拉取内嵌实时进度条：不阻断其他操作，直接在对应集数下方显示百分比、网速与剩余时间；支持 2GB LRU 智能滚动缓存与提字幕后自动清理临时切片缓存。\n4. 新增「精简摸鱼模式」(Alt+M) 与「老板键伪装屏」(Alt+B / Esc)，新增「新手与 API 使用指引」弹窗。\n5. 彻底修复局域网手机/平板联机 IP 与端口显示，新增 360/火绒/电脑管家/防火墙实时拦截体检提醒，修复国内语音识别偶发 NoneType 重试报错。",
   "assets": {
     "win": "https://github.com/li9042058-spec/linguaglow-updates/releases/download/v1.0.3/LinguaGlow_Patch_Win_v1.0.3.zip",
-    "win_sha256": "35412ae1ca5ed69584600acf2acc4c6da3c9c41f44f1636c75179907349aeecb",
+    "win_sha256": "004523fb7cb16aa383de30fb758064ae6997c8a7a19222b1ce8835e0a70aa3c3",
     "frontend": "https://github.com/li9042058-spec/linguaglow-updates/releases/download/v1.0.3/LinguaGlow_Patch_Frontend_v1.0.3.zip",
     "frontend_sha256": "ddb355463ce7e11c83a8ef462f7235899b8f8f56e962dd0b042ddc88d58543b8"
   }
